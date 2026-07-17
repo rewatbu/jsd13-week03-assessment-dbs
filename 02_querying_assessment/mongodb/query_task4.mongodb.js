@@ -18,4 +18,13 @@
 // Write in English or Thai. Do not skip this step.
 //
 // Your thinking:
-//
+//  - This problem will require the data from the order collection only
+//  - The question is how to aggregate the total price from all orders
+//  - and then format the output as a single document that have only a single value named total_revenue
+
+use("chrome-burger-db");
+
+db.orders.aggregate([
+    { $group: { _id: null, total_value: { $sum: "$total_price" }}},
+    { $project: { _id: 0, total_value: 1 }}
+])

@@ -39,6 +39,6 @@ db.orders.find(
 // This query is to sum the total price from all Jane's orders
 db.orders.aggregate([
     { $match: { "staff.staff_id": staffId._id } },
-    { $group: { _id: "$staff.staff_id", total_worth: {$sum: "$total_price"}}}
+    { $group: { _id: { firstName: "$staff.first_name", lastName: "$staff.last_name" }, total_worth: {$sum: "$total_price"}}}
 ]);
 // The total_worth is 195.50

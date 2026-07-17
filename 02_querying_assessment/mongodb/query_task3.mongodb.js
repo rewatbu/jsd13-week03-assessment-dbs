@@ -17,4 +17,10 @@
 // Write in English or Thai. Do not skip this step.
 //
 // Your thinking:
-// - This data analysis is to check the stock level which is in the 
+// - This data analysis is to check the stock level which is in the ingredients collection
+// - The condition is to find the items that has the level at 100 unit or more
+// - The query will require to filter the stock_level at greater or equal 100
+
+use("chrome-burger-db");
+
+db.ingredients.find({ stock_level: { $gte: 100 } }, { _id: 0, name: 1, stock_level: 1});
