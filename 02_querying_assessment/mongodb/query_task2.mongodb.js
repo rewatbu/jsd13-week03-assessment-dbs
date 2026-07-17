@@ -18,4 +18,6 @@
 // Write in English or Thai. Do not skip this step.
 //
 // Your thinking:
-//
+//  - The manager want the information about the 'staff' associated with her 'order' history with total worth
+//  - All data needed is included in the 'orders' collection
+//  - This problem will need to filter a staff and aggregate the total price from all orders associated with that staff

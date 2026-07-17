@@ -17,4 +17,11 @@
 // Write in English or Thai. Do not skip this step.
 //
 // Your thinking:
-//
+//   - The problem is to identify the menu items which have price less than $10.00
+//   - This requirement needs to look into the menu_items collection where the price is less than $10.00
+//   - First run 'use' command to select the database
+//   - MongoDB's query will use the following format command db.collection.find()
+
+use("chrome-burger-db");
+
+db.menu_items.find({ price: { $lt: 10 } });
