@@ -18,4 +18,15 @@
 -- Write in English or Thai. Do not skip this step.
 --
 -- Your thinking:
---
+-- >> We want to see all of the orders and their total price handled by Jane Doe
+-- .. Two table are needed: an orders table and a staff table
+-- .. INNER JOIN will be used to join two tables
+-- .. The query table will only shows order_date and total_price of each order
+-- .. that only associated with Jane Doe
+
+SELECT orders.order_date, orders.total_price
+FROM orders
+JOIN staff
+ON orders.staff_id = staff.staff_id
+WHERE staff.first_name = 'Jane' and staff.last_name = 'Doe'
+ORDER BY order_date;

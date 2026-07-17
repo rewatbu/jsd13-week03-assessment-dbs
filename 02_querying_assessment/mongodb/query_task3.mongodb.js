@@ -19,7 +19,7 @@
 // Your thinking:
 // - This data analysis is to check the stock level which is in the ingredients collection
 // - The condition is to find the items that has the level at 100 unit or more
-// - The query will require to filter the stock_level at greater or equal 100
+// - The query will require filtering the stock_level at greater or equal 100
 
 use("chrome-burger-db");
 

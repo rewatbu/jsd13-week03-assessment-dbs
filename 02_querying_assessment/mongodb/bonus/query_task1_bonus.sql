@@ -17,4 +17,10 @@
 -- Write in English or Thai. Do not skip this step.
 --
 -- Your thinking:
---
+-- >> SQL query will first pick the columns that we want to see which is equivalent to fields in MongoDB
+-- .. then identify the table where the data is located
+-- .. and finally add the condition of the data we want to see (the item price that is less than 10)
+
+SELECT name, price
+FROM MenuItems
+WHERE price < 10;

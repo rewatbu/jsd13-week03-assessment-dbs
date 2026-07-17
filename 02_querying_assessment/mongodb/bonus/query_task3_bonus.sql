@@ -17,4 +17,10 @@
 -- Write in English or Thai. Do not skip this step.
 --
 -- Your thinking:
---
+-- >> This query will find the name of the ingredients that have enough for weekly supply
+-- .. We looks in the ingredients table and select name and stock_level to display
+-- .. all ingredients that are equal or more than 100
+
+SELECT name AS overstock, stock_level
+FROM ingredients
+WHERE stock_level >= 100;
