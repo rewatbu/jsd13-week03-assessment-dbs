@@ -17,4 +17,4 @@
 // Write in English or Thai. Do not skip this step.
 //
 // Your thinking:
-//
+// - This data analysis is to check the stock level which is in the 
