@@ -17,4 +17,13 @@
 -- Write in English or Thai. Do not skip this step.
 --
 -- Your thinking:
---
+-- >> This query needs to link two tables: ingredients and Suppliers
+-- .. We need to list all ingredients sourced from the Freshest Farm Produce supplier
+-- .. The query will include name of the ingredient, stock_level, and unit to help in decision making
+-- .. The query could use either INNER JOIN or LEFT JOIN which will get the same result
+
+SELECT i.name, i.stock_level, i.unit, s.name
+FROM ingredients AS i
+LEFT JOIN Suppliers AS s
+ON i.supplier_id = s.supplier_id
+WHERE s.name = 'Freshest Farm Produce';

@@ -17,4 +17,11 @@
 -- Write in English or Thai. Do not skip this step.
 --
 -- Your thinking:
---
+-- >> The require data to answer this query is in a staff table
+-- .. We'll need to select 2 columns: first_name and last_name
+-- .. and filters the row that match only where the role column is "Cook"
+-- .. we can use CONCAT() function to combine first and last name into one column
+
+SELECT CONCAT(first_name, ' ', last_name) AS name
+FROM staff
+WHERE role = 'Cook';

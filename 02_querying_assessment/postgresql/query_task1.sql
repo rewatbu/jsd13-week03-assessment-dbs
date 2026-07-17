@@ -17,5 +17,9 @@
 -- Write in English or Thai. Do not skip this step.
 --
 -- Your thinking:
---
-select * from staff;
+-- >> The request is to find all menu items that have the category value as 'Side'
+-- .. with the name and the price information
+-- .. We can find all of these information in the MenuItems table
+
+SELECT name as "Side Dishes", price from MenuItems
+WHERE category = 'Side';

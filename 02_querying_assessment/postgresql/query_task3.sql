@@ -19,4 +19,13 @@
 -- Write in English or Thai. Do not skip this step.
 --
 -- Your thinking:
---
+-- >> This query will need to join two table: orders and staff
+-- .. the reference columns to join are staff_id on the Orders table
+-- .. and staff_id on the staff table
+
+SELECT CONCAT(s.first_name, ' ', s.last_name) AS full_name, COUNT(*) AS total_order
+FROM Orders AS o
+INNER JOIN staff AS s
+ON o.staff_id = s.staff_id
+GROUP BY full_name
+ORDER BY total_order DESC;
